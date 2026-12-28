@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f9e8ee">
+<title>Для Нагу ♡</title>
+<style>
+:root{--rose:#c56f89;--deep:#a94f70;--ink:#614653;--cream:#fffaf8}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:linear-gradient(145deg,#fff2f3,#f9e0e8 55%,#fff1e8);overflow-x:hidden}
+main{min-height:100vh;display:grid;place-items:center;padding:30px 16px;position:relative}
+.glow{position:fixed;width:340px;height:340px;border-radius:50%;background:#fff9;filter:blur(65px);top:8%;left:50%;transform:translateX(-50%);pointer-events:none}
+.card{position:relative;width:min(100%,550px);padding:34px 24px;background:#fffaf2ed;border:1px solid #fff;box-shadow:0 22px 70px #8d52601c;border-radius:30px;text-align:center;backdrop-filter:blur(8px)}
+.kicker{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#b77a83}
+h1{font-size:clamp(42px,10vw,60px);font-weight:normal;margin:12px 0 7px;color:var(--deep)}
+.flower{font-size:62px;display:block;margin:7px auto 8px;filter:drop-shadow(0 7px 7px #b85f7222)}
+.subtitle{font-size:18px;line-height:1.6;margin:0 auto 20px;max-width:390px}
+button{font-family:Georgia,serif;cursor:pointer;transition:.22s}
+.primary{border:0;background:linear-gradient(135deg,#cf8298,#b95e7d);color:white;padding:15px 25px;border-radius:999px;font-size:16px;box-shadow:0 9px 22px #a64f6630}
+.primary:hover,.choice:hover{transform:translateY(-2px)}
+.hint{font:12px Arial,sans-serif;color:#a88990;margin-top:12px}
+.letter{display:none;text-align:left;margin:25px auto 0;padding:24px 21px;background:#fff;border-radius:19px;box-shadow:inset 0 0 0 1px #f2e4df;line-height:1.85;font-size:17px;max-width:450px;animation:appear .65s ease}
+.letter.show{display:block}
+.letter h2,.invite h2{font-size:27px;font-weight:normal;color:var(--deep);text-align:center;margin:0 0 17px}
+.signature{text-align:right;color:var(--deep);font-style:italic;margin-top:20px}
+.invite{display:none;margin:24px auto 0;padding:24px 18px;background:linear-gradient(145deg,#fff0f3,#fff8f0);border:1px solid #f6dce3;border-radius:22px;animation:appear .7s ease}
+.invite.show{display:block}
+.mountain{font-size:55px;margin:0 0 10px}
+.invite p{font-size:17px;line-height:1.65;margin:10px auto 18px;max-width:390px}
+.choices{display:flex;flex-direction:column;gap:10px;max-width:330px;margin:18px auto 0}
+.choice{border:1px solid #e8bdc9;background:#fff;color:#9d506b;padding:13px 16px;border-radius:999px;font-size:15px}
+.choice.yes{background:#bd6b85;color:white;border-color:#bd6b85}
+.response{display:none;margin:18px auto 0;padding:17px;background:#fff;border-radius:16px;line-height:1.7;animation:appear .5s ease}
+.response.show{display:block}
+footer{font:10px Arial,sans-serif;color:#b18b8e;margin-top:25px;letter-spacing:1.5px}
+.petal{position:fixed;top:-30px;pointer-events:none;opacity:.55;animation:fall linear infinite}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.snow-layer{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.snow-layer span{position:absolute;top:-25px;color:#fff;text-shadow:0 1px 5px #c58da0;animation:snowfall linear infinite}
+@keyframes snowfall{to{transform:translate3d(35px,110vh,0) rotate(260deg)}}
+@media(min-width:600px){.card{padding:42px 42px 36px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main><div class="glow"></div>
+<section class="card">
+  <span class="kicker">маленький сюрприз для тебя</span>
+  <span class="flower">🌷</span>
+  <h1>Нагу</h1>
+  <p class="subtitle">Я хотел подарить тебе не только цветы,<br>но и кое-что от самого сердца…</p>
+  <button class="primary" id="openLetter">Открыть моё письмо ♡</button>
+  <div class="hint">нажми на конверт — здесь кое-что особенное</div>
+
+  <article class="letter" id="letter">
+    <h2>Моя дорогая Нагу,</h2>
+    <p>Эти цветы — лишь маленький знак того, как много ты для меня значишь.</p>
+    <p>Мне хочется, чтобы ты чаще улыбалась, чувствовала себя любимой и никогда не сомневалась в том, насколько ты особенна.</p>
+    <p>Спасибо тебе за твою улыбку, за тепло и за то особенное чувство, которое появляется у меня, когда я думаю о тебе.</p>
+    <p>Пусть в твоей жизни будет много поводов для счастья. А я очень хочу быть одним из них.</p>
+    <p class="signature">С нежностью — тот, кто очень тобой дорожит ♡</p>
+  </article>
+
+  <section class="invite" id="invite">
+    <div class="mountain">🏔️❄️🎿</div>
+    <h2>Нагу, у меня есть для тебя предложение… ♡</h2>
+    <p><strong>Поедешь со мной на свидание в горы?</strong></p>
+    <p>Представь: красивые заснеженные горы, катание на лыжах, наши улыбки, горячий чай и целый день вместе.</p>
+    <p>Я хочу, чтобы у нас появилось ещё одно особенное воспоминание. Только ты и я. ❤️</p>
+    <div class="choices">
+      <button class="choice yes" data-answer="yes">💗 Дааа! Хочу с тобой!</button>
+      <button class="choice" data-answer="choose">🎿 Конечно! Когда едем?</button>
+    </div>
+    <div class="response" id="response"></div>
+  </section>
+  <footer>СДЕЛАНО С ЛЮБОВЬЮ · ТОЛЬКО ДЛЯ ТЕБЯ</footer>
+</section></main>
+<script>
+document.getElementById('openLetter').addEventListener('click',()=>{
+ document.getElementById('letter').classList.add('show');
+ document.getElementById('invite').classList.add('show');
+ document.getElementById('openLetter').textContent='Письмо открыто ♡';
+ document.getElementById('invite').scrollIntoView({behavior:'smooth',block:'center'});
+});
+const response=document.getElementById('response');
+document.querySelectorAll('[data-answer]').forEach(btn=>btn.addEventListener('click',()=>{
+ response.classList.add('show');
+ response.innerHTML=btn.dataset.answer==='yes'
+ ? 'Урааа! 🥹💗 Тогда это наше зимнее приключение! Нас ждут горы, лыжи, горячий чай и много улыбок. День выберем вместе. ♡'
+ : 'Договорились! 🎿❄️ Выберем день, подготовим тёплые вещи — и отправимся за нашими зимними воспоминаниями! ♡';
+ if(!document.querySelector('.snow-layer')){
+  const layer=document.createElement('div');layer.className='snow-layer';layer.setAttribute('aria-hidden','true');
+  for(let i=0;i<32;i++){const flake=document.createElement('span');flake.textContent='❄';flake.style.left=(Math.random()*100)+'vw';flake.style.animationDuration=(5+Math.random()*8)+'s';flake.style.animationDelay=(-Math.random()*10)+'s';flake.style.fontSize=(10+Math.random()*12)+'px';layer.appendChild(flake);}
+  document.body.appendChild(layer);
+ }
+ response.scrollIntoView({behavior:'smooth',block:'nearest'});
+}));
+for(let i=0;i<15;i++){
+ const p=document.createElement('span');p.className='petal';p.textContent=['♡','✿','🌸'][i%3];
+ p.style.left=(Math.random()*100)+'vw';p.style.animationDuration=(10+Math.random()*13)+'s';
+ p.style.animationDelay=(-Math.random()*20)+'s';p.style.fontSize=(13+Math.random()*13)+'px';document.body.appendChild(p);
+}
+</script>
+</body></html>
